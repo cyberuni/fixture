@@ -234,8 +234,8 @@ importers:
         specifier: ^4.0.8
         version: 4.0.9
       type-plus:
-        specifier: 8.0.1
-        version: 8.0.1(typescript@7.0.2)
+        specifier: 8.0.2
+        version: 8.0.2(typescript@7.0.2)
       unpartial:
         specifier: ^1.0.8
         version: 1.0.8
@@ -1961,8 +1961,8 @@ packages:
     resolution: {integrity: sha512-2EZ8StW6tqaj71HGF60oUOmJrPQHidmZ5dcwv2VORofya9JthVrfZhxbzRMx/QxjPwYi754i2h5RFsZSDzpnaQ==}
     hasBin: true
 
-  type-plus@8.0.1:
-    resolution: {integrity: sha512-x1OtyTGuqmmnNu5+iL93KVsHLl6PMeRWUDN8yz+X4f86TuEcXSzX7EAdBK+3CFSp2jyVnQuzvof1Z/3Noc3Dig==}
+  type-plus@8.0.2:
+    resolution: {integrity: sha512-Y0Eys26vKdGKpBeq9oltixF+PSd1S4JQn55CrbM/Emp1TV4uOid/KuGGf/sB66N61JU1nTJgJMGwOGDBX1mIgg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       typescript: '>= 5.4.0'
@@ -2823,7 +2823,7 @@ snapshots:
       path-equal: 1.2.9
       satisfier: 5.4.6
       tersify: 4.0.9
-      type-plus: 8.0.1(typescript@7.0.2)
+      type-plus: 8.0.2(typescript@7.0.2)
     transitivePeerDependencies:
       - typescript
 
@@ -3632,7 +3632,7 @@ snapshots:
       '@turbo/windows-64': 2.11.13
       '@turbo/windows-arm64': 2.11.13
 
-  type-plus@8.0.1(typescript@7.0.2):
+  type-plus@8.0.2(typescript@7.0.2):
     dependencies:
       unpartial: 1.0.8
     optionalDependencies:
